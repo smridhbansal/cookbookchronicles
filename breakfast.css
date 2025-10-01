@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+header{
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+
+nav{
+   display: flex;
+}
+
+li:hover{
+    text-decoration: underline;
+}
+
+
+.left img{
+    width: 100px;
+    height: 100px;
+}
+
+.container{
+    padding:0 10vw;
+    margin: 0px 0px;
+    display: flex;
+}
+nav{
+    font-size: 15px;
+    text-decoration: none;
+}
+
+ nav ul li{
+    list-style: none;
+    padding: 0 20px;
+    float: left;
+    display: flex;  
+}
+body {
+    font-family: "Roboto", sans-serif;
+    margin: 20px;
+    background-color: white;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+.recipe {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #fff;
+}
+.recipe img {
+    width: 804px;
+    height: 512px;
+}
+.ingredients, .nutrition {
+    list-style-type: none;
+    padding: 0;
+}

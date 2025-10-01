@@ -1,0 +1,92 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family:"Roboto",sans-serif;
+    margin: 0;
+    padding: 0;
+    ;
+}
+header{
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+
+nav{
+   display: flex;
+}
+
+li:hover{
+    text-decoration: underline;
+}
+
+
+.left img{
+    width: 100px;
+    height: 100px;
+}
+
+.container{
+    padding:0 10vw;
+    margin: 0px 0px;
+    display: flex;
+}
+nav{
+    font-size: 15px;
+    text-decoration: none;
+}
+
+ nav ul li{
+    list-style: none;
+    padding: 0 20px;
+    float: left;
+    display: flex;  
+}
+.section1{
+    background: rgb(238, 236, 236);
+    height:34vh;
+}
+.plate img{
+    width: 1446px;
+    height: 85px;
+}
+.body img {
+    width: 120px;
+    height: 150px;
+}
+.homeimg{
+    width: 21vw;
+    margin: 12px 0;
+    height: 236px;
+    display:flex;
+}
+h1,h3{
+    text-align: center;
+    font-size: 45px;
+    font-family: 'Roboto';
+    color: dimgrey;
+};
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    font-size: 0.9em;
+    
+}
+.footer a {
+    text-decoration: none;
+}
+.social-links {
+    margin: 10px 0;
+}
+.social-icon {
+    width: 24px;
+    height: 24px;
+    margin: 0 10px;
+    vertical-align: middle;
+}
+
+}

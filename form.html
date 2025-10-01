@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>form</title>
+    <link rel="stylesheet" href="form.css">
+    
+</head>
+<body>
+  <div class="form-container">
+        <h2>Submit Your Recipe</h2>
+        <form id="recipeForm">
+         
+          <div class="form-group">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+    
+          <div class="form-group">
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+    
+         
+          <div class="form-group">
+            <label for="recipeName">Recipe Name:</label>
+            <input type="text" id="recipeName" name="recipeName" placeholder="Enter the recipe name" required>
+          </div>
+    
+          <div class="form-group">
+            <label for="cuisine">Cuisine Type:</label>
+            <select id="cuisine" name="cuisine" required>
+              <option value="">Select a cuisine</option>
+              <option value="Italian">Italian</option>
+              <option value="Mexican">Mexican</option>
+              <option value="Indian">Indian</option>
+              <option value="Chinese">Chinese</option>
+              <option value="American">American</option>
+              <option value="other">other</option>
+            </select>
+          </div>
+    
+          <div class="form-group">
+            <label for="prepTime">Preparation Time (in minutes):</label>
+            <input type="number" id="prepTime" name="prepTime" placeholder="e.g., 30" required>
+          </div>
+    
+          <div class="form-group">
+            <label for="servings">Number of Servings:</label>
+            <input type="number" id="servings" name="servings" placeholder="e.g., 4" required>
+          </div>
+    
+          <div class="form-group">
+            <label for="ingredients">Ingredients (separated by commas):</label>
+            <textarea id="ingredients" name="ingredients" placeholder="List ingredients here..." required></textarea>
+          </div>
+    
+          <div class="form-group">
+            <button type="submit" id="submitBtn">Submit your recipe</button>
+            <button type="reset" id="resetBtn">Reset</button>
+          </div>
+    </form>
+ <script>
+  document.getElementById('submitBtn').addEventListener('click', function(event) {
+    event.preventDefault(); 
+    alert("Thank you for submitting your recipe!");
+  });
+
+ 
+  document.getElementById('resetBtn').addEventListener('click', function(event) {
+    event.preventDefault(); // Prevent the form from resetting immediately
+    alert("Form is reset");
+    // Optionally, reset the form manually after the alert
+    document.getElementById('recipeForm').reset();
+  });
+ </script>
+    
+</body>
+</html>

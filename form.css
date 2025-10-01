@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+* {
+    margin: 5px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto" sans-serif ;
+  }
+
+  body {
+    background-color: transparent;
+    background-image: url("background1.png") ;
+    background-repeat: no-repeat ;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+  }
+
+  .form-container {
+    background-color: transparent;
+    padding: 20px;
+    width: 100%;
+    max-width: 523px;
+  }
+
+  .form-container h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #070707;
+    text-align: center;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    display: block;
+    font-weight: bold;
+    color: #070707;
+    margin-bottom: 5px;
+  }
+
+  .form-group input[type="text"],
+  .form-group input[type="email"],
+  .form-group input[type="number"],
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    resize: vertical;
+  }
+
+  .form-group textarea {
+    height: 100px;
+  }
+
+  .form-group input[type="submit"] {
+    background-color: #4CAF50;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .form-group input[type="submit"]:hover {
+    background-color: #45a049;
+  }
+
+  .note {
+    font-size: 14px;
+    color: #070707;
+    text-align: center;
+    margin-top: 10px;
+  }
+  button{
+    height: 25px;
+    width: 155px;
+    color: #070707;
+  }

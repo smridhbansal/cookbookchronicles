@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+header{
+    position: sticky;
+    top: 0;
+    background-color: white;
+    font-family: "Roboto" sans-serif;
+}
+
+nav{
+   display: flex;
+}
+
+li:hover{
+    text-decoration: underline;
+}
+
+
+.left img{
+    width: 100px;
+    height: 100px;
+}
+
+.container{
+    padding:0 10vw;
+    margin: 0px 0px;
+    display: flex;
+}
+nav{
+    font-size: 15px;
+    text-decoration: none;
+}
+
+ nav ul li{
+    list-style: none;
+    padding: 0 20px;
+    float: left;
+    display: flex;  
+}
+body {
+    font-family: Arial,  sans-serif ;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #f3e7dd, #fdfcfb);
+}
+.container1 {
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.header {
+    text-align: center;
+    margin-top: 20px;
+}
+.header h1 {
+    color: #5A5A5A;
+    font-size: 2.5em;
+;
+}
+.header p {
+    font-size: 1.2em;
+    color: #555;
+    margin-top: 10px;
+}
+.story-image {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.story-text {
+    margin-top: 20px;
+    text-align: justify;
+    font-size: 1.1em;
+}
+.highlight {
+    color: #d9534f;
+    font-weight: bold;
+}
+.footer {
+    text-align: center;
+    padding: 15px;
+    color: #fff;
+    background-color: #333;
+    margin-top: 40px;
+    font-size: 0.9em;
+    border-radius: 0 0 15px 15px;
+}
